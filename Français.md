@@ -1,0 +1,1 @@
+Bienvenue sur le wiki php-mvc!
