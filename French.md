@@ -27,7 +27,7 @@
 
 ### Create package.json
 
-* Créez un fichier **package.json** dans le dossier public du projet
+* Créez un fichier **package.json** dans le dossier public/ du projet
 * Renseignez les informations importantes tel que le nom du projet & les dépendances Frontend
 * [Doc](https://docs.npmjs.com/files/package.json)
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/public/package.json)
@@ -36,7 +36,7 @@
 
 * Ouvrez le terminal dans le dossier public du projet
 * Tapez `npm install`
-* Cela installera les dépendances Frontend dans le dossier public/nodes_modules/ & produira le package-lock.json
+* Cela installera les dépendances Frontend dans le dossier nodes_modules/ & produira le package-lock.json
 * [Doc](https://docs.npmjs.com/cli/install)
 
 ***
