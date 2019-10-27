@@ -34,7 +34,7 @@
 
 ### Add package-lock.json
 
-* Ouvrez le terminal dans le dossier public du projet
+* Ouvrez le terminal dans le dossier public/ du projet
 * Tapez `npm install`
 * Cela installera les dépendances Frontend dans le dossier nodes_modules/ & produira le package-lock.json
 * [Doc](https://docs.npmjs.com/cli/install)
