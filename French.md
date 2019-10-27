@@ -6,37 +6,37 @@
 
 ### Create .gitignore
 
-* Créez un fichier **.gitignore** à la racine du projet
+* Créez un fichier **.gitignore** à la racine
 * Renseignez les noms des dossiers & des fichiers que l'on ne souhaite pas commiter avec Git
 * [Doc](https://git-scm.com/docs/gitignore)
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/.gitignore)
 
 ### Create composer.json
 
-* Créez un fichier **composer.json** à la racine du projet
+* Créez un fichier **composer.json** à la racine
 * Renseignez les informations importantes tel que le nom du projet, la version, l'autoload & les dépendances PHP
 * [Doc](https://getcomposer.org/doc/04-schema.md)
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/composer.json)
 
 ### Add composer.lock
 
-* Ouvrez le terminal à la racine du projet
+* Ouvrez le terminal à la racine
 * Tapez `composer install`
-* Cela installera les dépendances PHP, produira le composer.lock & l'autoload
+* Cela installera les dépendances PHP dans le dossier _/vendor/_, produira les fichiers **composer.lock** & **autoload.php**
 * [Doc](https://getcomposer.org/doc/03-cli.md)
 
 ### Create package.json
 
-* Créez un fichier **package.json** dans le dossier public/ du projet
+* Créez un fichier **package.json** dans le dossier _/public/_
 * Renseignez les informations importantes tel que le nom du projet & les dépendances Frontend
 * [Doc](https://docs.npmjs.com/files/package.json)
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/public/package.json)
 
 ### Add package-lock.json
 
-* Ouvrez le terminal dans le dossier public/ du projet
+* Ouvrez le terminal dans le dossier _/public/_
 * Tapez `npm install`
-* Cela installera les dépendances Frontend dans le dossier nodes_modules/ & produira le package-lock.json
+* Cela installera les dépendances Frontend dans le dossier _/public/nodes_modules/_ & produira le fichier **package-lock.json**
 * [Doc](https://docs.npmjs.com/cli/install)
 
 ***
@@ -45,13 +45,33 @@
 
 ### Create Router.php
 
+* Créez un fichier **Router.php** dans le dossier _/src/_
+* La classe **Router** doit gérer les routes vers toutes les méthodes de tous les contrôleurs
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Router.php)
+
 ### Create index.php
+
+* Créez un fichier **index.php** dans le dossier _/public/_
+* L'index est le point d'entrée de l'application, sera visible de l'extérieur & ne doit contenir que le strict minimum de logique
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/public/index.php)
 
 ### Create MainController.php
 
+* Créer un fichier **MainController.php** dans le dossier _/src/Controller/_
+* La classe **MainController** doit gérer tous les besoins recurrants sur l'ensemble de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Controller/MainController.php)
+
 ### Create HomeController.php
 
+* Créer un fichier **HomeController.php** dans le dossier _/src/Controller/_
+* La classe **HomeController** doit gérer tous les besoins de la page **home** de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Controller/HomeController.php)
+
 ### Create home.twig
+
+* Créer un fichier **home.twig** dans le dossier _/src/View/_
+* La vue **home** doit afficher tous les éléments que l'on souhaite disponibles à l'accueil de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/home.twig)
 
 ***
 
