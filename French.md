@@ -65,13 +65,13 @@
 
 * Créer un fichier **HomeController.php** dans le dossier _/src/Controller/_
 * La classe **HomeController** doit gérer tous les besoins de la page **home** de l'application
-* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Controller/HomeController.php)
+* [Exemple](https://github.com/philippebeck/php-mvc/commit/662468e480b4c7a28dafe5ca2af6b401d561bcf0)
 
 ### Create home.twig
 
 * Créer un fichier **home.twig** dans le dossier _/src/View/_
 * La vue **home** doit afficher tous les éléments que l'on souhaite disponibles à l'accueil de l'application
-* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/home.twig)
+* [Exemple](https://github.com/philippebeck/php-mvc/commit/2eccbc1d6e68f5fa2221b5c0ca1b44aa3a9a07c7)
 
 ***
 
