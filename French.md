@@ -79,6 +79,10 @@
 
 ### Create db.sql
 
+* Créer un fichier **db.sql** dans le dossier _/config/_
+* La création de la BDD, des tables & l'insertion des données se fait via l'import de ce fichier dans PhpMyAdmin
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/config/db.sql)
+
 ### Create db.php
 
 ### Create PDOFactory.php
