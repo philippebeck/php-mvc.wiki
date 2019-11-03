@@ -1,14 +1,14 @@
 # Procédure de construction du projet PHP-MVC
 
-[0.1.0 : Init Project](#0.1.0 : Init Project)
-[0.1.1 : Init Controller](#0.1.1 : Init Controller)
-[0.1.2 : Init Model](#0.1.2 : Init Model)
-[0.1.3 : Init View](#0.1.3 : Init View)
-[0.2.0 : Init App](#0.2.0 : Init App)
+* [Init Project](#Init_Project)  
+* [Init Controller](#Init_Controller)
+* [Init Model](#Init_Model)
+* [Init View](#Init_View)
+* [Init App](#Init_App)
 
 ***
 
-## 0.1.0 : Init Project
+## Init Project
 
 ### Create .gitignore
 
