@@ -103,13 +103,37 @@
 
 ### Create ModelFactory.php
 
+* Créez un fichier **ModelFactory.php** dans le dossier */src/Model/Factory/*
+* Crée le Model s'il n'existe pas & le renvoie
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/Factory/ModelFactory.php)
+
 ### Create MainModel.php
+
+* Créez un fichier **MainModel.php** dans le dossier */src/Model/*
+* La classe **MainModel** est abstraite & doit être héritée par toutes les modèles de l'application
+* Cette classe mère **crée les requêtes CRUD** pour l'ensemble de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/MainModel.php)
 
 ### Create UserModel.php
 
+* Créez un fichier **UserModel.php** dans le dossier */src/Model/*
+* La classe **UserModel** gère les requêtes vers la BDD pour la table **User**
+* L'absence de méthode dans son corps se justifie par l'utilisation de l'héritage de la classe **MainModel**
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model//UserModel.php)
+
 ### Update HomeController to get Users Datas
 
-### Udpate home.twig to use Users Datas 
+* Modifiez le fichier **HomeController.php**
+* L'ajout d'un appel au modèle **UserModel** via le **ModelFactory** pour lister les données est nécessaire pour récupérer les informations
+* L'ajout d'un argument supplémentaire (pour renvoyer une variable contenant les données des utilisateurs sous forme de tableau) est alors possible pour permettre l'accès à ces données depuis la vue **home**
+* [Exemple](https://github.com/philippebeck/php-mvc/commit/5d5543a963b92fd6c7269dc4eee8c0656e5e27dc)
+
+### Udpate home.twig to use Users Datas
+
+* Modifiez le fichier **home.twig**
+* L'ajout d'une structure HTML pour accueillir une seconde partie est préférable
+* L'ajout dans cette seconde partie d'une boucle sur le tableau récupéré permet d'en afficher le contenu utilisateur par utilisateur
+* [Exemple](https://github.com/philippebeck/php-mvc/commit/ca790e46d918c4f6f8044b657ef96eb37c559aa0)
 
 ***
 
