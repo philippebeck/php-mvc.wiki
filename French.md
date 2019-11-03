@@ -130,7 +130,7 @@
 
 ### Udpate home.twig to use Users Datas
 
-* Modifiez le fichier **home.twig**
+* Modifiez le fichier **home.twig** afin d'utiliser les données récupérées depuis la **BDD**
 * L'ajout d'une structure HTML pour accueillir une seconde partie est préférable
 * L'ajout dans cette seconde partie d'une boucle sur le tableau récupéré permet d'en afficher le contenu utilisateur par utilisateur
 * [Exemple](https://github.com/philippebeck/php-mvc/commit/ca790e46d918c4f6f8044b657ef96eb37c559aa0)
@@ -141,17 +141,46 @@
 
 ### Create navbar.twig to include it
 
+* Créez un fichier **navbar.twig** dans le dossier */src/View/layout/*
+* La création d'un fichier dont la balise principale est une balise **<nav>** & contenant uniquement le code HTML de la navbar permet de l'inclure dans le layout grâce à la fonction Twig **include()**
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/layout/navbar.twig)
+
 ### Create footer.twig to include it
+
+* Créez un fichier **footer.twig** dans le dossier */src/View/layout/*
+* La création d'un fichier dont la balise principale est une balise **<footer>** & contenant uniquement le code HTML du footer permet de l'inclure dans le layout grâce à la fonction Twig **include()**
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/layout/footer.twig)
 
 ### Create style.css
 
+* Créez un fichier **style.css** dans le dossier */public/css/*
+* Ce fichier **CSS** contient le code CSS personnalisé de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/public/css/style.css)
+
 ### Create script.js
+
+* Créez un fichier **script.js** dans le dossier */public/js/*
+* Ce fichier **JS** contient le code JS personnalisé de l'application
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/public/js/script.js)
 
 ### Create layout.twig & link the previous files
 
+* Créez un fichier **layout.twig** dans le dossier */src/View/layout/*
+* Ce fichier contient la structure principale de toutes les vues & appelle grâce à la fonction **block()** les informations spécifiques de chaque vue
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/layout/layout.twig)
+
 ### Create PhpMvcExtension.php
 
+* Créez un fichier **PhpTwigExtension.php** dans le dossier */src/Controller/Extension/*
+* Ce fichier permet de définir des éléments tel que des méthodes afin que ces éléments soient utilisables depuis les vues Twig
+* [Doc](https://symfony.com/doc/current/templating/twig_extension.html)
+* [Exemple](https://github.com/philippebeck/php-mvc/tree/master/src/Controller/Extension/PhpMvcExtension.php)
+
 ### Update home.twig to implement the layout
+
+* Modifiez le fichier **home.twig** afin d'intégrer le layout
+* L'intégration du layout se fait en appelant le layout avec le mot clef **extends**, puis en définissant les blocks de données à intégrer avec la fonction **block()**
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/View/home.twig)
 
 ***
 
