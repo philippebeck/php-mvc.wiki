@@ -1,14 +1,8 @@
 # Procédure de construction du projet PHP-MVC
 
-* [Init Project](#project)  
-* [Init Controller](#controller)
-* [Init Model](#model)
-* [Init View](#view)
-* [Init App](#app)
-
 ***
 
-## Init Project {#project}
+## Init Project
 
 ### Create .gitignore
 
@@ -47,7 +41,7 @@
 
 ***
 
-## Init Controller {#controller}
+## Init Controller
 
 ### Create Router.php
 
@@ -81,7 +75,7 @@
 
 ***
 
-## Init Model {#model}
+## Init Model
 
 ### Create db.sql
 
@@ -143,7 +137,7 @@
 
 ***
 
-## Init View {#view}
+## Init View
 
 ### Create navbar.twig to include it
 
@@ -190,7 +184,7 @@
 
 ***
 
-## Init App {#app}
+## Init App
 
 ### Connect to Dependabot, Codacy & Code Climate
 
