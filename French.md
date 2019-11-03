@@ -57,19 +57,19 @@
 
 ### Create MainController.php
 
-* Créer un fichier **MainController.php** dans le dossier */src/Controller/*
+* Créez un fichier **MainController.php** dans le dossier */src/Controller/*
 * La classe **MainController** doit gérer tous les besoins recurrants sur l'ensemble de l'application
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Controller/MainController.php)
 
 ### Create HomeController.php
 
-* Créer un fichier **HomeController.php** dans le dossier */src/Controller/*
+* Créez un fichier **HomeController.php** dans le dossier */src/Controller/*
 * La classe **HomeController** doit gérer tous les besoins de la page **home** de l'application
 * [Exemple](https://github.com/philippebeck/php-mvc/commit/662468e480b4c7a28dafe5ca2af6b401d561bcf0)
 
 ### Create home.twig
 
-* Créer un fichier **home.twig** dans le dossier */src/View/*
+* Créez un fichier **home.twig** dans le dossier */src/View/*
 * La vue **home** doit afficher tous les éléments que l'on souhaite disponibles à l'accueil de l'application
 * [Exemple](https://github.com/philippebeck/php-mvc/commit/2eccbc1d6e68f5fa2221b5c0ca1b44aa3a9a07c7)
 
@@ -79,25 +79,25 @@
 
 ### Create db.sql
 
-* Créer un fichier **db.sql** dans le dossier */config/*
+* Créez un fichier **db.sql** dans le dossier */config/*
 * La création de la BDD, des tables & l'insertion des données se fait via l'import de ce fichier dans PhpMyAdmin
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/config/db.sql)
 
 ### Create db.php
 
-* Créer un fichier **db.php** dans le dossier */config/*
+* Créez un fichier **db.php** dans le dossier */config/*
 * L'accès à la BDD se fait grâce aux Contantes Globales définies dans ce fichier
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/config/db.php)
 
 ### Create PDOFactory.php
 
-* Créer un fichier **PDOFactory.php** dans le dossier */src/Model/Factory/*
+* Créez un fichier **PDOFactory.php** dans le dossier */src/Model/Factory/*
 * Crée la connexion à SQL via PDO si elle n'existe pas & renvoie PDO
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/Factory/PDOFactory.php)
 
 ### Create PDOModel.php
 
-* Créer un fichier **PDOModel.php** dans le dossier */src/Model/*
+* Créez un fichier **PDOModel.php** dans le dossier */src/Model/*
 * Prépare les requêtes requises en paramètres, les exécute & renvoie un résultat
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/PDOModel.php)
 
