@@ -93,9 +93,13 @@
 
 * Créer un fichier **PDOFactory.php** dans le dossier */src/Model/Factory/*
 * Crée la connexion à SQL via PDO si elle n'existe pas & renvoie PDO
-* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/PDOFactory.php)
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/Factory/PDOFactory.php)
 
 ### Create PDOModel.php
+
+* Créer un fichier **PDOModel.php** dans le dossier */src/Model/*
+* Prépare les requêtes requises en paramètres, les exécute & renvoie un résultat
+* [Exemple](https://github.com/philippebeck/php-mvc/blob/master/src/Model/PDOModel.php)
 
 ### Create ModelFactory.php
 
