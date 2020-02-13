@@ -183,13 +183,13 @@
 * [Codacy](https://www.codacy.com)
 * [Code Climate](https://codeclimate.com)
 
-### Fix Code to get good Badges
-
-* Effectuez les corrections possibles concernant les issues présentées par les outils
-* Un badge permet de voir en temps réel le niveau de qualité & de maintenabilité du projet
-
 ### Create README.md
 
 * Modifiez le fichier **README.md**
 * Ce fichier contient les informations principales du projet : sa description, sa procédure d'installation, ses liens, ses badges, etc...
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/README.md)
+
+### Fix Code to get good Badges
+
+* Effectuez les corrections possibles concernant les issues présentées par les outils
+* Un badge permet de voir en temps réel le niveau de qualité & de maintenabilité du projet
