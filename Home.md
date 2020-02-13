@@ -188,25 +188,8 @@
 * Effectuez les corrections possibles concernant les issues présentées par les outils
 * Un badge permet de voir en temps réel le niveau de qualité & de maintenabilité du projet
 
-### Make as a Package on Packagist (optionnel)
-
-* Si l'on souhaite faire un package gérable avec **Composer** de son projet
-* Soumettez le projet sur Packagist, puis reliez-le à l'aide d'un Webhook depuis les *Settings* du repository
-* [Submit @Packgist](https://packagist.org/packages/submit)
-
 ### Create README.md
 
 * Modifiez le fichier **README.md**
 * Ce fichier contient les informations principales du projet : sa description, sa procédure d'installation, ses liens, ses badges, etc...
 * [Exemple](https://github.com/philippebeck/php-mvc/blob/master/README.md)
-
-### Make as a Template on GitHub (optionnel)
-
-* Si l'on souhaite faire un template GitHub de son projet
-* Cochez la case *Template repository* dans les *Settings* du repository
-* Un bouton *Use this template* devient alors apparent & permet d'initialiser un nouveau projet à partir du code du projet Template
-
-### Create the first Release (optionnel)
-
-* La création d'un Release permet de proposer une version finie du projet
-* Mais également, concernant **Packagist**, cela permet la mise à jour automatique du package (tant que le numéro de version est nouveau)
