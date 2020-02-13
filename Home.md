@@ -65,13 +65,11 @@
 
 * Créez un fichier **HomeController.php** dans le dossier */src/Controller/*
 * La classe **HomeController** doit gérer tous les besoins de la page **home** de l'application
-* [Exemple](https://github.com/philippebeck/php-mvc/commit/662468e480b4c7a28dafe5ca2af6b401d561bcf0)
 
 ### Create home.twig
 
 * Créez un fichier **home.twig** dans le dossier */src/View/*
 * La vue **home** doit afficher tous les éléments que l'on souhaite disponibles à l'accueil de l'application
-* [Exemple](https://github.com/philippebeck/php-mvc/commit/2eccbc1d6e68f5fa2221b5c0ca1b44aa3a9a07c7)
 
 ***
 
@@ -126,14 +124,12 @@
 * Modifiez le fichier **HomeController.php**
 * L'ajout d'un appel au modèle **UserModel** via le **ModelFactory** pour lister les données est nécessaire pour récupérer les informations
 * L'ajout d'un argument supplémentaire (pour renvoyer une variable contenant les données des utilisateurs sous forme de tableau) est alors possible pour permettre l'accès à ces données depuis la vue **home**
-* [Exemple](https://github.com/philippebeck/php-mvc/commit/5d5543a963b92fd6c7269dc4eee8c0656e5e27dc)
 
 ### Udpate home.twig to use Users Datas
 
 * Modifiez le fichier **home.twig** afin d'utiliser les données récupérées depuis la **BDD**
 * L'ajout d'une structure HTML pour accueillir une seconde partie est préférable
 * L'ajout dans cette seconde partie d'une boucle sur le tableau récupéré permet d'en afficher le contenu utilisateur par utilisateur
-* [Exemple](https://github.com/philippebeck/php-mvc/commit/ca790e46d918c4f6f8044b657ef96eb37c559aa0)
 
 ***
 
